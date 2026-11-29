@@ -1,6 +1,8 @@
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
+    alias(libs.plugins.kotlin.serialization)
+    alias(libs.plugins.android.legacy.kapt)
 }
 
 android {
@@ -55,4 +57,25 @@ dependencies {
     androidTestImplementation(libs.androidx.junit)
     debugImplementation(libs.androidx.compose.ui.test.manifest)
     debugImplementation(libs.androidx.compose.ui.tooling)
+    // Navigation
+    implementation("androidx.navigation:navigation-compose:2.8.5")
+
+    // Ktor & Serialization
+    implementation("io.ktor:ktor-client-android:2.3.12")
+    implementation("io.ktor:ktor-client-content-negotiation:2.3.12")
+    implementation("io.ktor:ktor-serialization-kotlinx-json:2.3.12")
+
+    // Room Database
+    implementation("androidx.room:room-runtime:2.7.1")
+    implementation("androidx.room:room-ktx:2.7.1")
+    kapt("androidx.room:room-compiler:2.7.1")
+
+    // LiveData observeAsState
+    implementation("androidx.compose.runtime:runtime-livedata:1.7.6")
+
+    // Glide Compose (لتحميل صور الأكل)
+    implementation("com.github.bumptech.glide:compose:1.0.0-beta01")
+
+    // Material Icons (عشان أيقونة البحث)
+    implementation("androidx.compose.material:material-icons-core")
 }
