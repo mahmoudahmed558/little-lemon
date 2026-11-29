@@ -1,0 +1,15 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:width="180dp"
+    android:height="40dp"
+    android:viewportWidth="180"
+    android:viewportHeight="40"
+    tools:targetApi="21">
+    <!-- Lemon Icon -->
+    <path
+        android:fillColor="#F4CE14"
+        android:pathData="M20,6 C28,6 34,12 34,20 C34,28 28,34 20,34 C12,34 6,28 6,20 C6,12 12,6 20,6 Z" />
+    <path
+        android:fillColor="#495E57"
+        android:pathData="M20,2 C23,2 26,4 26,7 C23,7 20,5 20,2 Z" />
+</vector>
